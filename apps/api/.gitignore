@@ -1,0 +1,66 @@
+# =========================
+# Node / TypeScript
+# =========================
+node_modules/
+dist/
+build/
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo
+
+# =========================
+# n8n
+# =========================
+.n8n/
+n8n-data/
+n8n.sqlite
+n8n.sqlite-journal
+
+# =========================
+# Monorepo tooling
+# =========================
+.turbo/
+.pnpm-store/
+
+# =========================
+# Supabase / Local DB
+# =========================
+supabase/.temp/
+supabase/.env
+
+# =========================
+# Logs & temp
+# =========================
+tmp/
+temp/
+.cache/
+
+# =========================
+# Frontend (Vite / Next)
+# =========================
+apps/**/.vite/
+apps/**/.next/
+apps/**/out/
